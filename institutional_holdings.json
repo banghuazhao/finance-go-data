@@ -1,0 +1,130 @@
+{
+  "period_end": "2026-06-30",
+  "companies": [
+    {
+      "ticker": "MSFT",
+      "cik": 789019,
+      "filers": 6213
+    },
+    {
+      "ticker": "AMZN",
+      "cik": 1018724,
+      "filers": 6126
+    },
+    {
+      "ticker": "AAPL",
+      "cik": 320193,
+      "filers": 6111
+    },
+    {
+      "ticker": "NVDA",
+      "cik": 1045810,
+      "filers": 5957
+    },
+    {
+      "ticker": "GOOGL",
+      "cik": 1652044,
+      "filers": 5779
+    },
+    {
+      "ticker": "JPM",
+      "cik": 19617,
+      "filers": 5126
+    },
+    {
+      "ticker": "META",
+      "cik": 1326801,
+      "filers": 5056
+    },
+    {
+      "ticker": "BRK-B",
+      "cik": 1067983,
+      "filers": 4901
+    },
+    {
+      "ticker": "AVGO",
+      "cik": 1730168,
+      "filers": 4823
+    },
+    {
+      "ticker": "JNJ",
+      "cik": 200406,
+      "filers": 4673
+    },
+    {
+      "ticker": "LLY",
+      "cik": 59478,
+      "filers": 4619
+    },
+    {
+      "ticker": "V",
+      "cik": 1403161,
+      "filers": 4563
+    },
+    {
+      "ticker": "WMT",
+      "cik": 104169,
+      "filers": 4397
+    },
+    {
+      "ticker": "TSLA",
+      "cik": 1318605,
+      "filers": 4287
+    },
+    {
+      "ticker": "COST",
+      "cik": 909832,
+      "filers": 4232
+    },
+    {
+      "ticker": "ABBV",
+      "cik": 1551152,
+      "filers": 4210
+    },
+    {
+      "ticker": "CVX",
+      "cik": 93410,
+      "filers": 4119
+    },
+    {
+      "ticker": "HD",
+      "cik": 354950,
+      "filers": 4095
+    },
+    {
+      "ticker": "CSCO",
+      "cik": 858877,
+      "filers": 4068
+    },
+    {
+      "ticker": "CAT",
+      "cik": 18230,
+      "filers": 4043
+    },
+    {
+      "ticker": "PG",
+      "cik": 80424,
+      "filers": 4015
+    },
+    {
+      "ticker": "AMD",
+      "cik": 2488,
+      "filers": 3980
+    },
+    {
+      "ticker": "MU",
+      "cik": 723125,
+      "filers": 3889
+    },
+    {
+      "ticker": "MRK",
+      "cik": 310158,
+      "filers": 3824
+    },
+    {
+      "ticker": "KO",
+      "cik": 21344,
+      "filers": 3628
+    }
+  ]
+}
