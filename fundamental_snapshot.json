@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-12-05",
-  "universe_period_end": "2026-06-30",
+  "generated_on": "2026-12-14",
+  "universe_period_end": "2026-09-30",
   "universe_size": 25,
   "companies": [
     {
@@ -62,17 +62,6 @@
       "liabilities_to_assets": 0.3024050826416432
     },
     {
-      "cik": 19617,
-      "ticker": "JPM",
-      "name": "JPMORGAN CHASE & CO",
-      "fiscal_end": "2025-12-31",
-      "filed": "2026-02-13",
-      "accession": "0001628280-26-008131",
-      "revenue_growth": 0.027546238933069005,
-      "net_margin": 0.31268258727192005,
-      "liabilities_to_assets": 0.9180912562995774
-    },
-    {
       "cik": 1326801,
       "ticker": "META",
       "name": "Meta Platforms, Inc.",
@@ -83,6 +72,17 @@
       "net_margin": 0.3008369574952977,
       "free_cash_flow": 46109000000.0,
       "liabilities_to_assets": 0.4064739454840023
+    },
+    {
+      "cik": 19617,
+      "ticker": "JPM",
+      "name": "JPMORGAN CHASE & CO",
+      "fiscal_end": "2025-12-31",
+      "filed": "2026-02-13",
+      "accession": "0001628280-26-008131",
+      "revenue_growth": 0.027546238933069005,
+      "net_margin": 0.31268258727192005,
+      "liabilities_to_assets": 0.9180912562995774
     },
     {
       "cik": 1067983,
@@ -152,30 +152,6 @@
       "free_cash_flow": 14923000000.0
     },
     {
-      "cik": 1318605,
-      "ticker": "TSLA",
-      "name": "Tesla, Inc.",
-      "fiscal_end": "2025-12-31",
-      "filed": "2026-01-29",
-      "accession": "0001628280-26-003952",
-      "revenue_growth": -0.029306991503736307,
-      "net_margin": 0.04000970187815706,
-      "free_cash_flow": 6220000000.0,
-      "liabilities_to_assets": 0.39868365673483014
-    },
-    {
-      "cik": 909832,
-      "ticker": "COST",
-      "name": "COSTCO WHOLESALE CORP /NEW",
-      "fiscal_end": "2026-08-30",
-      "filed": "2026-10-07",
-      "accession": "0000909832-26-000093",
-      "revenue_growth": 0.10143695387577888,
-      "net_margin": 0.03043337709546963,
-      "free_cash_flow": 9382000000.0,
-      "liabilities_to_assets": 0.59792239878713
-    },
-    {
       "cik": 1551152,
       "ticker": "ABBV",
       "name": "AbbVie Inc.",
@@ -198,15 +174,39 @@
       "liabilities_to_assets": 0.40688616470994904
     },
     {
-      "cik": 354950,
-      "ticker": "HD",
-      "name": "HOME DEPOT, INC.",
-      "fiscal_end": "2026-02-01",
-      "filed": "2026-03-18",
-      "accession": "0001628280-26-019436",
-      "revenue_growth": 0.03240467921310982,
-      "net_margin": 0.08595908503002739,
-      "liabilities_to_assets": 0.8780817355725772
+      "cik": 909832,
+      "ticker": "COST",
+      "name": "COSTCO WHOLESALE CORP /NEW",
+      "fiscal_end": "2026-08-30",
+      "filed": "2026-10-07",
+      "accession": "0000909832-26-000093",
+      "revenue_growth": 0.10143695387577888,
+      "net_margin": 0.03043337709546963,
+      "free_cash_flow": 9382000000.0,
+      "liabilities_to_assets": 0.59792239878713
+    },
+    {
+      "cik": 1318605,
+      "ticker": "TSLA",
+      "name": "Tesla, Inc.",
+      "fiscal_end": "2025-12-31",
+      "filed": "2026-01-29",
+      "accession": "0001628280-26-003952",
+      "revenue_growth": -0.029306991503736307,
+      "net_margin": 0.04000970187815706,
+      "free_cash_flow": 6220000000.0,
+      "liabilities_to_assets": 0.39868365673483014
+    },
+    {
+      "cik": 2488,
+      "ticker": "AMD",
+      "name": "ADVANCED MICRO DEVICES INC",
+      "fiscal_end": "2025-12-27",
+      "filed": "2026-02-04",
+      "accession": "0000002488-26-000018",
+      "revenue_growth": 0.34337793290672874,
+      "net_margin": 0.12514795461762754,
+      "free_cash_flow": 6735000000.0
     },
     {
       "cik": 858877,
@@ -221,17 +221,6 @@
       "liabilities_to_assets": 0.6121091972199295
     },
     {
-      "cik": 18230,
-      "ticker": "CAT",
-      "name": "CATERPILLAR INC",
-      "fiscal_end": "2025-12-31",
-      "filed": "2026-02-13",
-      "accession": "0000018230-26-000008",
-      "revenue_growth": 0.04289527689055533,
-      "free_cash_flow": 8918000000.0,
-      "liabilities_to_assets": 0.7837602069280316
-    },
-    {
       "cik": 80424,
       "ticker": "PG",
       "name": "PROCTER & GAMBLE Co",
@@ -242,17 +231,6 @@
       "net_margin": 0.18436896773600514,
       "free_cash_flow": 15147000000.0,
       "liabilities_to_assets": 0.5707352929553197
-    },
-    {
-      "cik": 2488,
-      "ticker": "AMD",
-      "name": "ADVANCED MICRO DEVICES INC",
-      "fiscal_end": "2025-12-27",
-      "filed": "2026-02-04",
-      "accession": "0000002488-26-000018",
-      "revenue_growth": 0.34337793290672874,
-      "net_margin": 0.12514795461762754,
-      "free_cash_flow": 6735000000.0
     },
     {
       "cik": 723125,
@@ -267,6 +245,17 @@
       "liabilities_to_assets": 0.2935861308502818
     },
     {
+      "cik": 354950,
+      "ticker": "HD",
+      "name": "HOME DEPOT, INC.",
+      "fiscal_end": "2026-02-01",
+      "filed": "2026-03-18",
+      "accession": "0001628280-26-019436",
+      "revenue_growth": 0.03240467921310982,
+      "net_margin": 0.08595908503002739,
+      "liabilities_to_assets": 0.8780817355725772
+    },
+    {
       "cik": 310158,
       "ticker": "MRK",
       "name": "Merck & Co., Inc.",
@@ -278,15 +267,15 @@
       "free_cash_flow": 12360000000.0
     },
     {
-      "cik": 21344,
-      "ticker": "KO",
-      "name": "COCA COLA CO",
+      "cik": 18230,
+      "ticker": "CAT",
+      "name": "CATERPILLAR INC",
       "fiscal_end": "2025-12-31",
-      "filed": "2026-02-20",
-      "accession": "0001628280-26-010047",
-      "revenue_growth": 0.018699135164998618,
-      "net_margin": 0.2733985523873094,
-      "free_cash_flow": 5296000000.0
+      "filed": "2026-02-13",
+      "accession": "0000018230-26-000008",
+      "revenue_growth": 0.04289527689055533,
+      "free_cash_flow": 8918000000.0,
+      "liabilities_to_assets": 0.7837602069280316
     }
   ]
 }
