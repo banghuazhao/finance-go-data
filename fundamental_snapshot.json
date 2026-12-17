@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-12-14",
+  "generated_on": "2026-12-17",
   "universe_period_end": "2026-09-30",
   "universe_size": 25,
   "companies": [
@@ -100,12 +100,12 @@
       "cik": 1730168,
       "ticker": "AVGO",
       "name": "Broadcom Inc.",
-      "fiscal_end": "2025-11-02",
-      "filed": "2025-12-18",
-      "accession": "0001730168-25-000121",
-      "revenue_growth": 0.23874432853763525,
-      "free_cash_flow": 26914000000.0,
-      "liabilities_to_assets": 0.5248638159586655
+      "fiscal_end": "2026-11-01",
+      "filed": "2026-12-16",
+      "accession": "0001730168-26-000094",
+      "revenue_growth": 0.6674910388654969,
+      "free_cash_flow": 45281000000.0,
+      "liabilities_to_assets": 0.4464254956865794
     },
     {
       "cik": 200406,
