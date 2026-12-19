@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_on": "2026-12-17",
+  "generated_on": "2026-12-19",
   "universe_period_end": "2026-09-30",
   "universe_size": 25,
   "companies": [
@@ -235,7 +235,7 @@
     {
       "cik": 723125,
       "ticker": "MU",
-      "name": "Micron Technology, Inc.",
+      "name": "MICRON TECHNOLOGY INC",
       "fiscal_end": "2026-09-03",
       "filed": "2026-10-09",
       "accession": "0000723125-26-000023",
